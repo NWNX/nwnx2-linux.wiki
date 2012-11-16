@@ -1,0 +1,1 @@
+Welcome to the nwnx2-linux wiki!
