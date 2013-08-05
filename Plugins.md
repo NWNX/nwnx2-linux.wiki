@@ -1,7 +1,7 @@
 # Core functionality
 
 Plugin | Links | Description
---- | :-: | :-
+---|---|---
 areas            | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1244) | Load new area resrefs (.are and .git) at runtime, by means of ResMan.
 chat             | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=490) | Run a script on chat message events, optionally suppress & modify messages.
 extend           | - | Hides/modifies various [intrinsics](https://github.com/NWNX/nwnx2-linux/blob/master/plugins/extend/nwnx2.example.ini).
@@ -27,14 +27,14 @@ visibility       | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1585) | Overri
 # Event handlers
 
 Plugin | Links | Description
---- | :-: | :-
+---|---|---
 dmactions    | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1372) | Hook various actions performed by DM clients (like give XP), optionally suppress.
 events       | - | Hook various events performed by clients (like Stealth Mode), optionally suppress.
 
 # Combat system/Ruleset modifications
 
 Plugin | Links | Description
---- | :-: | :-
+---|---|---
 defenses     | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1185) | 
 spells       | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1240) | 
 weapons      | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1175) | 
@@ -42,13 +42,13 @@ weapons      | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1175) |
 # Database connectors
 
 Plugin |  Links | Description
---- | :-: | :-
+---|---|---
 odmbc      | - | Provides support for sqlite3, mysql and postgres, including [SCO/RCO](SCORCO) support.
 
 # Language hooks & support
 
 Plugin |  Links | Description
---- | :-: | :-
+---|---|---
 lua        | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1724) | Embedded lua interpreter
 jvm        | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1478) | Embedded jvm with [ResMan](ResMan) and [SCO/RCO](SCORCO) support
 ruby       | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1114) | Embedded ruby 1.9/2.0 interpreter
@@ -57,13 +57,13 @@ leto       | - | Leto support (not recommended except for legacy support). ***un
 # Clientside extensions
 
 Plugin |  Links | Description
---- | :-: | :-
+---|---|---
 connect    | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1937) | Connector plugin for [NWNCX](NWNCX).
 
 # Out-of-tree plugins
 A list of plugins that are out of tree, but may still be of interest.
 
 Plugin |  Links | Description
---- | :-: | :-
+---|---|---
 haks       | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1878) | Control visibility of Haks and the TLK on player login
 redis      | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=2074) | redis connector with two-way pubsub, [ResMan](ResMan) and [SCO/RCO](SCORCO) support
