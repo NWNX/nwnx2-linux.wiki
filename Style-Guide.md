@@ -6,7 +6,7 @@ This document is a collaborative draft and not final!
 
 All code needs to go through code formatting to match a unified style, mostly because it needs to remain maintainable by everyone, and to avoid whitespace churn.
 
-We use astyle for this, with the following settings:
+We use [astyle](http://astyle.sourceforge.net/) for this, with the following settings:
 
     --style=kr
     --lineend=linux
@@ -15,7 +15,7 @@ We use astyle for this, with the following settings:
     --indent-spaces=4
     --indent-switches
     --max-code-length=100
-    --pad-heade
+    --pad-header
     --pad-oper
     --unpad-paren
 
@@ -39,4 +39,4 @@ Likewise, all plugins are required use the new cmake system. PRs not providing a
 
 ## NWN includes
 
-NWN includes, whereever needed, should go into a "nwn" subdirectory for each plugin.
+NWN includes, wherever needed, should go into a "nwn" subdirectory for each plugin.
