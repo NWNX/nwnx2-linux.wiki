@@ -43,4 +43,4 @@ NWN includes, wherever needed, should go into a "nwn" subdirectory for each plug
 
 ## Plugin Settings
 
-Please include a **nwnx2.ini** file with a description of all plugin specific settings.
+Please include a **nwnx2.ini** file with a description of all plugin specific settings and sensible defaults for any new plugin.
