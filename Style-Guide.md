@@ -35,7 +35,7 @@ All new plugins are required to use the new 2.8-style API (found in api/). PRs f
 
 ## Building
 
-Likewise, all plugins are required use the new cmake system. PRs not providing a CMakeFiles.txt or describing a Makefile will be rejected.
+Likewise, all plugins are required use the new cmake system. PRs not providing a CMakeFiles.txt or describing a Makefile will be rejected.  Not all plugins will be used by everyone, so please inform the user of any missing dependencies without halting the build.
 
 ## NWN includes
 
@@ -43,4 +43,4 @@ NWN includes, wherever needed, should go into a "nwn" subdirectory for each plug
 
 ## Plugin Settings
 
-Please include a **nwnx2.ini** file with a description of all plugin specific settings and sensible defaults for any new plugin.
+Please include a `nwnx2.ini` file with a description of all plugin specific settings and sensible defaults for any new plugin.
