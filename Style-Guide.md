@@ -40,3 +40,7 @@ Likewise, all plugins are required use the new cmake system. PRs not providing a
 ## NWN includes
 
 NWN includes, wherever needed, should go into a "nwn" subdirectory for each plugin.
+
+## Plugin Settings
+
+Please include a **nwnx2.ini** file with a description of all plugin specific settings.
