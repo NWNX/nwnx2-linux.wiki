@@ -9,6 +9,7 @@ All code needs to go through code formatting to match a unified style, mostly be
 We use astyle for this, with the following settings:
 
     --style=kr
+    --lineend=linux
     --break-blocks=all
     --indent=force-tab
     --indent-spaces=4
@@ -20,7 +21,7 @@ We use astyle for this, with the following settings:
 
 This is just a partial set to get started and can probably be improved upon.
 
-Please make sure to commit all your files with unix-style line endings, and in UTF-8. Special code sequences that need to be ASCII should be given in escape notation.
+Please make sure to commit all your files in UTF-8. Special code sequences that need to be ASCII should be given in escape notation.
 
 ## Readme
 
