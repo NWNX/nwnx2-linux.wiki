@@ -39,11 +39,11 @@ Likewise, all plugins are required use the new cmake system. PRs not providing a
 
 ## NWN includes
 
-NWN includes, wherever needed, should go into a "nwn" subdirectory for each plugin.
+NWN includes, wherever needed, should go into a "nwn" subdirectory for each plugin. The main include should be named after the plugin, for example `nwnx_chat.nss`. This is useful for a build process that collects includes and artifacts automatically.
 
 ## Plugin Settings
 
-Please include a `nwnx2.ini` file with a description of all plugin specific settings and sensible defaults for any new plugin.
+Please include a `nwnx2.ini` file with a description of all plugin specific settings and sensible defaults for any new plugin, if any.
 
 ## NWNX PluginLink Events
 
@@ -57,6 +57,12 @@ Core events by nwserver are under `NWServer/*`, for example: `NWServer/RunScript
 
 NWNX-related events are grouped under `NWNX/*`, for example: `NWNX/PluginsLoaded`.
 
+Plugins using events sent by other plugins would `#include "pluginname/pluginlink.h"`, since the plugins directory is added to the search path. Do not use "../".
+
 ## NWNX PluginLink Services
 
-Services follow the same naming scheme as outlined above; except with a suffix of "Service". Example: `Chat/Message()` -> `struct ChatMessageService {}`.
+Services follow the same naming scheme as outlined above. They are grouped into plugins, core, and nwnx itself.
+
+Every callable service as a `()` appended to it's event name. For example, a service provided by the chat plugin to send messages could be named `Chat/Message()`. The related struct would be `ChatMessageService`.
+
+Plugins using services by other plugins would `#include "pluginname/pluginlink.h"`, since the plugins directory is added to the search path. Do not use "../".
