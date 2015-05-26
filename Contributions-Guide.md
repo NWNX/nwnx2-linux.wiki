@@ -51,7 +51,9 @@ Plugins can export events through the provided PluginLink interface. All neccess
 
 Naming events works as follows: `Plugin/Event`. Examples include: `Chat/Message`, `Resources/DemandRes`. It is recommended to keep names simple and in camelcase. You are free to group events as you see fit, for example in sub-categories as needs warrant.
 
-The associated C definitions (structs) are always named the same, with the slash removed and "Event" appended, like so: `ChatMessageEvent`.
+Every event needs to have a defined constant matching the naming scheme: `EVENT_CHAT_MESSAGE`, resolving to the actual string literal.
+
+The associated C definitions (structs) are named similarly patterned as well, with the slash removed and "Event" appended, like so: `ChatMessageEvent`.
 
 Core events by nwserver are under `NWServer/*`, for example: `NWServer/RunScript` and their definitions are in `core_pluginlink.h` in the repository root.
 
@@ -66,3 +68,5 @@ Services follow the same naming scheme as outlined above. They are grouped into 
 Every callable service as a `()` appended to it's event name. For example, a service provided by the chat plugin to send messages could be named `Chat/Message()`. The related struct would be `ChatMessageService`.
 
 Plugins using services by other plugins would `#include "pluginname/pluginlink.h"`, since the plugins directory is added to the search path. Do not use "../".
+
+**You are strongly discouraged from using string literals to reference events and services. Use the provided constants instead, to catch typos and dependency errors at compile time.**
