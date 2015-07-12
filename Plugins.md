@@ -10,6 +10,7 @@ funcs            | - | Helpers exposing internal nwserver functionality.
 functions        | - | Old plugin version of funcs with overlapping functionality. Will eventually be merged into funcs.
 funcsext         | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1360) | More advanced helpers.
 hashset          | - | Simple hash/map support for nwscript.
+mhash            | - | Wraps libmash for fast hash generation, adds support for mcrypt and mcrypt-keygen.
 mnx              | - | (not recommended unless you have a very specific usecase) Allows asynchronous communication with external processes over udp.
 names            | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=547) | Set displayed player/creature names per-client.
 optimizations    | - | A experimental plugin that may increase server performance by 20% in background load and up to several times (eliminating lag) in certain situations.
