@@ -18,6 +18,7 @@ profiler         | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=509) | A simpl
 reset            | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=529) | Simple server reset plugin.
 resman           | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=490) | Load resrefs (gff files) at runtime from the filesystem, or via Plugin Interlink.
 serverlist       | - | Expose server to the new replacement masterserver.
+statsd           | - | Allows efficient sending of timing/counter data to a statsd.
 structs          | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=818) | Low-level access to effect & itemproperty memory structures.
 system           | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=1512) | System-level utility functions: File reading/writing, server shutdown, etc. Use with care!
 tmi              | [Forum](http://nwnx.org/phpBB2/viewtopic.php?t=860) | Increase the TMI cutoff limit for scripts.
