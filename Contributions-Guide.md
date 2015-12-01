@@ -11,7 +11,6 @@ We use [astyle](http://astyle.sourceforge.net/) for this, with the following set
     --style=kr
     --lineend=linux
     --break-blocks=all
-    --indent=force-tab
     --indent-spaces=4
     --indent-switches
     --max-code-length=100
